@@ -1,0 +1,21 @@
+{
+  "titulo": "Fotossíntese",
+  "filhos": [
+    { "titulo": "Luz", "filhos": [
+      { "titulo": "Clorofila" },
+      { "titulo": "Fase clara" }
+    ] },
+    { "titulo": "Água", "filhos": [
+      { "titulo": "Raízes" },
+      { "titulo": "Transpiração" }
+    ] },
+    { "titulo": "CO₂", "filhos": [
+      { "titulo": "Estômatos" },
+      { "titulo": "Ciclo de Calvin" }
+    ] },
+    { "titulo": "Produtos", "filhos": [
+      { "titulo": "Glicose" },
+      { "titulo": "Oxigênio" }
+    ] }
+  ]
+}
