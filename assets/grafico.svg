@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="640" viewBox="0 0 880 640">
+<rect width="880" height="640" rx="24" fill="#0d0621"/>
+<text x="48" y="52" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#f5efff">ARA 132 · Mapa mental radial</text>
+<line x1="440.0" y1="320.0" x2="523.4" y2="236.6" stroke="#ec4899" stroke-width="2.5" opacity="0.65"/>
+<line x1="523.4" y1="236.6" x2="530.3" y2="102.0" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<line x1="523.4" y1="236.6" x2="658.0" y2="229.7" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<line x1="440.0" y1="320.0" x2="523.4" y2="403.4" stroke="#ec4899" stroke-width="2.5" opacity="0.65"/>
+<line x1="523.4" y1="403.4" x2="658.0" y2="410.3" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<line x1="523.4" y1="403.4" x2="530.3" y2="538.0" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<line x1="440.0" y1="320.0" x2="356.6" y2="403.4" stroke="#ec4899" stroke-width="2.5" opacity="0.65"/>
+<line x1="356.6" y1="403.4" x2="349.7" y2="538.0" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<line x1="356.6" y1="403.4" x2="222.0" y2="410.3" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<line x1="440.0" y1="320.0" x2="356.6" y2="236.6" stroke="#ec4899" stroke-width="2.5" opacity="0.65"/>
+<line x1="356.6" y1="236.6" x2="222.0" y2="229.7" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<line x1="356.6" y1="236.6" x2="349.7" y2="102.0" stroke="#a78bfa" stroke-width="2.5" opacity="0.65"/>
+<circle cx="440.0" cy="320.0" r="34" fill="#1b0f3d" stroke="#f472b6" stroke-width="3"/>
+<text x="440.0" y="372.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Fotossíntese</text>
+<circle cx="523.4" cy="236.6" r="27" fill="#1b0f3d" stroke="#ec4899" stroke-width="3"/>
+<text x="523.4" y="281.6" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Luz</text>
+<circle cx="530.3" cy="102.0" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="530.3" y="140.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Clorofila</text>
+<circle cx="658.0" cy="229.7" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="658.0" y="267.7" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Fase clara</text>
+<circle cx="523.4" cy="403.4" r="27" fill="#1b0f3d" stroke="#ec4899" stroke-width="3"/>
+<text x="523.4" y="448.4" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Água</text>
+<circle cx="658.0" cy="410.3" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="658.0" y="448.3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Raízes</text>
+<circle cx="530.3" cy="538.0" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="530.3" y="576.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Transpiração</text>
+<circle cx="356.6" cy="403.4" r="27" fill="#1b0f3d" stroke="#ec4899" stroke-width="3"/>
+<text x="356.6" y="448.4" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">CO₂</text>
+<circle cx="349.7" cy="538.0" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="349.7" y="576.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Estômatos</text>
+<circle cx="222.0" cy="410.3" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="222.0" y="448.3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Ciclo de Calvin</text>
+<circle cx="356.6" cy="236.6" r="27" fill="#1b0f3d" stroke="#ec4899" stroke-width="3"/>
+<text x="356.6" y="281.6" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Produtos</text>
+<circle cx="222.0" cy="229.7" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="222.0" y="267.7" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Glicose</text>
+<circle cx="349.7" cy="102.0" r="20" fill="#1b0f3d" stroke="#a78bfa" stroke-width="3"/>
+<text x="349.7" y="140.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f5efff">Oxigênio</text>
+</svg>
